@@ -1,0 +1,2031 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- ===== 爬虫索引标签 / 网站图标 / 统计代码 ===== -->
+    <meta name="robots" content="index,follow">
+    <meta name="bingbot" content="index,follow">
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+    <script type="text/javascript" src="https://io.1130.hk/888.js"></script>
+    <title>嗯～啊～亲一点～🔞🈲视频_全文阅读|我吃西红柿奇幻力作</title>
+    <meta name="description" content="嗯～啊～亲一点～🔞🈲视频是著名作家我吃西红柿创作的玄幻巨著，讲述少年林雷·巴鲁克历经磨难终成主神的传奇旅程。本站提供盘龙全文阅读、TXT精校下载，章节更新快、无弹窗干扰，完美适配手机与电脑端，即刻开启热血玄幻之旅。">
+    <meta name="keywords" content="嗯～啊～亲一点～🔞🈲视频,盘龙全文阅读,盘龙TXT下载,我吃西红柿,奇幻小说,盘龙戒指,林雷巴鲁克">
+    <style>
+        /* ===== 全局CSS变量 ===== */
+        :root {
+            --primary: #e0a526;
+            --primary-light: #f4c95d;
+            --primary-dark: #a67c1b;
+            --bg-deep: #0b0a12;
+            --bg-mid: #131020;
+            --bg-glow: rgba(224, 165, 38, 0.08);
+            --card-bg: rgba(255, 255, 255, 0.045);
+            --card-border: rgba(255, 255, 255, 0.09);
+            --text-main: #f2ede4;
+            --text-sub: #a39b8f;
+            --text-dim: #6b655c;
+            --radius-pill: 70px;
+            --radius-lg: 24px;
+            --shadow-hover: 0 12px 40px rgba(0, 0, 0, 0.45);
+            --transition-base: all 0.3s ease;
+            --nav-height: 64px;
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: "PingFang SC", "Microsoft YaHei", "Segoe UI", sans-serif;
+            font-size: 17px;
+            line-height: 1.9;
+            background: var(--bg-deep);
+            color: var(--text-main);
+            overflow-x: hidden;
+        }
+        /* ===== 粒子背景 ===== */
+        #particle-canvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+            pointer-events: none;
+            opacity: 0.35;
+        }
+        /* ===== 通用容器 ===== */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+            position: relative;
+            z-index: 1;
+        }
+        section {
+            position: relative;
+            z-index: 1;
+        }
+        /* ===== 导航栏 ===== */
+        .site-nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: var(--nav-height);
+            background: rgba(11, 10, 18, 0.82);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+            z-index: 999;
+            transition: var(--transition-base);
+        }
+        .nav-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 24px;
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            height: 42px;
+            text-decoration: none;
+        }
+        .logo-icon {
+            width: 42px;
+            height: 42px;
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .logo-text {
+            font-size: 20px;
+            font-weight: 800;
+            letter-spacing: 2px;
+            color: var(--text-main);
+            white-space: nowrap;
+        }
+        .nav-menu {
+            display: flex;
+            align-items: center;
+            gap: 28px;
+            list-style: none;
+        }
+        .nav-menu a {
+            text-decoration: none;
+            color: var(--text-sub);
+            font-size: 15px;
+            font-weight: 500;
+            transition: var(--transition-base);
+            position: relative;
+        }
+        .nav-menu a::after {
+            content: "";
+            position: absolute;
+            bottom: -6px;
+            left: 50%;
+            width: 0;
+            height: 2px;
+            background: var(--primary);
+            border-radius: 2px;
+            transition: var(--transition-base);
+            transform: translateX(-50%);
+        }
+        .nav-menu a:hover {
+            color: var(--text-main);
+        }
+        .nav-menu a:hover::after {
+            width: 18px;
+        }
+        /* ===== 首屏Banner ===== */
+        .hero {
+            min-height: 65vh;
+            min-height: 600px;
+            background: linear-gradient(135deg, #0b0a12 0%, #1a1427 60%, #141020 100%);
+            display: flex;
+            align-items: center;
+            padding: calc(var(--nav-height) + 40px) 0 40px;
+            position: relative;
+            overflow: hidden;
+        }
+        .hero::before {
+            content: "";
+            position: absolute;
+            width: 520px;
+            height: 520px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(224, 165, 38, 0.17) 0%, transparent 70%);
+            top: -80px;
+            left: -120px;
+            animation: glowFloat 8s ease-in-out infinite alternate;
+        }
+        .hero::after {
+            content: "";
+            position: absolute;
+            width: 380px;
+            height: 380px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(224, 165, 38, 0.10) 0%, transparent 70%);
+            bottom: -100px;
+            right: -60px;
+            animation: glowFloat 6s ease-in-out infinite alternate-reverse;
+        }
+        @keyframes glowFloat {
+            0% {
+                transform: translateY(0) scale(1);
+            }
+            100% {
+                transform: translateY(20px) scale(1.05);
+            }
+        }
+        .hero-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+            width: 100%;
+        }
+        .hero-left {
+            flex: 1.1;
+            max-width: 540px;
+        }
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: #fff;
+            color: #2a2a2a;
+            font-size: 13px;
+            font-weight: 600;
+            border-radius: 50px;
+            padding: 7px 18px;
+            margin-bottom: 22px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+            animation: fadeSlideDown 0.7s ease-out both;
+        }
+        .hero-badge span {
+            font-size: 14px;
+        }
+        .hero h1 {
+            font-size: 46px;
+            font-weight: 900;
+            line-height: 1.25;
+            color: var(--text-main);
+            letter-spacing: 2px;
+            margin-bottom: 18px;
+            animation: fadeSlideUp 0.7s 0.1s ease-out both;
+        }
+        .hero-subtitle {
+            color: #b9b1a5;
+            font-size: 16px;
+            line-height: 1.8;
+            margin-bottom: 24px;
+            max-width: 460px;
+            animation: fadeSlideUp 0.7s 0.2s ease-out both;
+        }
+        .hero-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 30px;
+            animation: fadeSlideUp 0.7s 0.3s ease-out both;
+        }
+        .hero-tags .tag {
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            border-radius: 50px;
+            padding: 6px 18px;
+            font-size: 14px;
+            color: var(--text-sub);
+            backdrop-filter: blur(4px);
+        }
+        .hero-btns {
+            display: flex;
+            gap: 16px;
+            animation: fadeSlideUp 0.7s 0.4s ease-out both;
+        }
+        .btn-primary {
+            background: var(--primary);
+            color: #1a1305;
+            border: none;
+            border-radius: 50px;
+            padding: 13px 34px;
+            font-size: 16px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: var(--transition-base);
+            text-decoration: none;
+            display: inline-block;
+        }
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 28px rgba(224, 165, 38, 0.35);
+            background: var(--primary-light);
+        }
+        .btn-secondary {
+            background: transparent;
+            color: var(--text-main);
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            border-radius: 50px;
+            padding: 13px 26px;
+            font-size: 15px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: var(--transition-base);
+            text-decoration: none;
+            display: inline-block;
+        }
+        .btn-secondary:hover {
+            border-color: var(--primary);
+            color: var(--primary);
+            transform: translateY(-3px);
+        }
+        /* Banner右侧窗口 */
+        .hero-right {
+            flex: 0.9;
+            max-width: 500px;
+            animation: fadeSlideUp 0.8s 0.3s ease-out both;
+        }
+        .computer-window {
+            background: #1a1625;
+            border: 1px solid #2c2640;
+            border-radius: 18px;
+            box-shadow: 0 25px 80px rgba(0, 0, 0, 0.5);
+            overflow: hidden;
+            backdrop-filter: blur(8px);
+        }
+        .window-topbar {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 14px 18px;
+            background: rgba(255, 255, 255, 0.04);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+        }
+        .topbar-dots {
+            display: flex;
+            gap: 6px;
+        }
+        .topbar-dots span {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+        }
+        .topbar-dots span:nth-child(1) {
+            background: #ff5f57;
+        }
+        .topbar-dots span:nth-child(2) {
+            background: #febc2e;
+        }
+        .topbar-dots span:nth-child(3) {
+            background: #28c840;
+        }
+        .topbar-title {
+            color: var(--text-dim);
+            font-size: 13px;
+            margin-left: 12px;
+            letter-spacing: 1px;
+        }
+        .window-body {
+            display: flex;
+            min-height: 220px;
+        }
+        .window-aside {
+            width: 90px;
+            padding: 18px 10px;
+            border-right: 1px solid rgba(255, 255, 255, 0.05);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 14px;
+        }
+        .aside-icon {
+            width: 48px;
+            height: 48px;
+            border-radius: 14px;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+            color: #1a1305;
+            box-shadow: 0 4px 18px rgba(224, 165, 38, 0.3);
+        }
+        .aside-name {
+            color: var(--text-sub);
+            font-size: 12px;
+            text-align: center;
+            letter-spacing: 1px;
+            line-height: 1.4;
+        }
+        .window-center {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            position: relative;
+        }
+        .gauge-wrap {
+            text-align: center;
+        }
+        .gauge-value {
+            font-size: 36px;
+            font-weight: 800;
+            color: var(--text-main);
+            margin-top: -56px;
+            position: relative;
+            z-index: 2;
+        }
+        .gauge-label {
+            font-size: 13px;
+            color: var(--text-dim);
+            margin-top: 4px;
+        }
+        .window-right {
+            width: 130px;
+            padding: 18px 12px;
+            border-left: 1px solid rgba(255, 255, 255, 0.05);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 10px;
+        }
+        .data-row {
+            display: flex;
+            justify-content: space-between;
+            font-size: 13px;
+        }
+        .data-label {
+            color: var(--text-dim);
+        }
+        .data-value {
+            color: var(--text-main);
+            font-weight: 600;
+        }
+        /* ===== 核心优势 ===== */
+        .section-advantage {
+            padding: 90px 0;
+            background: linear-gradient(180deg, var(--bg-deep) 0%, var(--bg-mid) 100%);
+            position: relative;
+        }
+        .section-advantage::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: var(--bg-glow);
+            pointer-events: none;
+        }
+        .section-header {
+            text-align: center;
+            margin-bottom: 56px;
+        }
+        .section-header h2 {
+            font-size: 36px;
+            font-weight: 800;
+            letter-spacing: 2px;
+            color: var(--text-main);
+            margin-bottom: 12px;
+        }
+        .section-header p {
+            color: var(--text-dim);
+            font-size: 16px;
+        }
+        .adv-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+        }
+        .adv-card {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: var(--radius-pill);
+            padding: 36px 30px;
+            text-align: center;
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            transition: var(--transition-base);
+            position: relative;
+            overflow: hidden;
+        }
+        .adv-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-hover);
+            border-color: rgba(224, 165, 38, 0.4);
+        }
+        .adv-icon {
+            width: 70px;
+            height: 70px;
+            margin: 0 auto 20px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, rgba(224, 165, 38, 0.2) 0%, rgba(224, 165, 38, 0.05) 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 30px;
+            color: var(--primary);
+        }
+        .adv-card h3 {
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 12px;
+            color: var(--text-main);
+        }
+        .adv-card p {
+            color: var(--text-sub);
+            font-size: 14px;
+            line-height: 1.7;
+        }
+        /* ===== 精选视频 ===== */
+        .section-video {
+            padding: 90px 0;
+            background: var(--bg-deep);
+        }
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+        .video-card {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            transition: var(--transition-base);
+        }
+        .video-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-hover);
+            border-color: rgba(224, 165, 38, 0.35);
+        }
+        .video-thumbnail {
+            position: relative;
+            height: 180px;
+            background: linear-gradient(135deg, #1a1427 0%, #2a1f3d 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+        .video-thumbnail .cat-label {
+            position: absolute;
+            top: 14px;
+            left: 14px;
+            background: rgba(0, 0, 0, 0.6);
+            border-radius: 50px;
+            padding: 4px 14px;
+            font-size: 12px;
+            color: #fff;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            backdrop-filter: blur(4px);
+        }
+        .play-btn {
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.9);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #1a1305;
+            font-size: 20px;
+            box-shadow: 0 8px 28px rgba(0, 0, 0, 0.3);
+            transition: var(--transition-base);
+            cursor: pointer;
+        }
+        .video-card:hover .play-btn {
+            transform: scale(1.1);
+            background: var(--primary);
+        }
+        .video-duration {
+            position: absolute;
+            right: 14px;
+            bottom: 14px;
+            background: rgba(0, 0, 0, 0.75);
+            color: #fff;
+            font-size: 12px;
+            border-radius: 50px;
+            padding: 3px 10px;
+        }
+        .video-info {
+            padding: 20px 20px 22px;
+        }
+        .video-title {
+            font-size: 17px;
+            font-weight: 700;
+            color: var(--text-main);
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            margin-bottom: 8px;
+        }
+        .video-desc {
+            color: var(--text-sub);
+            font-size: 14px;
+            line-height: 1.8;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            margin-bottom: 14px;
+            min-height: 48px;
+        }
+        .video-meta {
+            display: flex;
+            gap: 16px;
+            font-size: 13px;
+            color: var(--text-dim);
+            margin-bottom: 14px;
+        }
+        .video-meta span {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        .video-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+        .tag-video {
+            background: var(--primary);
+            color: #1a1305;
+            border-radius: 50px;
+            padding: 3px 12px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        .tag {
+            background: rgba(255, 255, 255, 0.08);
+            color: var(--text-sub);
+            border-radius: 50px;
+            padding: 3px 12px;
+            font-size: 12px;
+        }
+        /* ===== 相关资讯 ===== */
+        .section-news {
+            padding: 90px 0;
+            background: var(--bg-mid);
+        }
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            grid-auto-rows: 1fr;
+        }
+        .news-card {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: var(--radius-lg);
+            padding: 26px 24px 20px;
+            display: flex;
+            flex-direction: column;
+            min-height: 240px;
+            transition: var(--transition-base);
+        }
+        .news-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-hover);
+            border-color: rgba(224, 165, 38, 0.3);
+        }
+        .news-date {
+            color: var(--primary);
+            font-size: 13px;
+            font-weight: 500;
+            margin-bottom: 10px;
+        }
+        .news-title {
+            font-size: 17px;
+            font-weight: 700;
+            color: var(--text-main);
+            line-height: 1.5;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            margin-bottom: 10px;
+            min-height: 52px;
+        }
+        .news-excerpt {
+            color: var(--text-sub);
+            font-size: 14px;
+            line-height: 1.8;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            margin-bottom: 16px;
+            flex: 1;
+        }
+        .news-link {
+            color: var(--text-dim);
+            font-size: 13px;
+            text-decoration: none;
+            margin-top: auto;
+            transition: var(--transition-base);
+            display: inline-block;
+        }
+        .news-link:hover {
+            color: var(--primary);
+        }
+        /* ===== FAQ ===== */
+        .section-faq {
+            padding: 90px 0;
+            background: var(--bg-deep);
+        }
+        .faq-list {
+            max-width: 820px;
+            margin: 0 auto;
+        }
+        .faq-item {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: var(--radius-lg);
+            margin-bottom: 18px;
+            overflow: hidden;
+            transition: var(--transition-base);
+        }
+        .faq-item:hover {
+            border-color: rgba(224, 165, 38, 0.3);
+            box-shadow: var(--shadow-hover);
+            transform: translateY(-2px);
+        }
+        .faq-question {
+            padding: 22px 26px;
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            cursor: pointer;
+            user-select: none;
+        }
+        .faq-question i {
+            color: var(--primary);
+            font-size: 18px;
+            width: 24px;
+            text-align: center;
+        }
+        .faq-question h3 {
+            flex: 1;
+            font-size: 17px;
+            font-weight: 700;
+            color: var(--primary);
+            line-height: 1.5;
+        }
+        .faq-toggle-icon {
+            color: var(--text-dim);
+            transition: transform 0.3s ease;
+        }
+        .faq-item.active .faq-toggle-icon {
+            transform: rotate(45deg);
+        }
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.45s ease, padding 0.3s ease;
+            padding: 0 26px;
+        }
+        .faq-item.active .faq-answer {
+            max-height: 400px;
+            padding: 0 26px 24px;
+        }
+        .faq-answer ul {
+            padding-left: 20px;
+        }
+        .faq-answer li {
+            color: var(--text-sub);
+            line-height: 1.9;
+            margin-bottom: 6px;
+            font-size: 15px;
+        }
+        /* ===== 评论模块 ===== */
+        .section-comment {
+            padding: 90px 0;
+            background: var(--bg-mid);
+        }
+        .comment-wrap {
+            display: flex;
+            gap: 40px;
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: var(--radius-lg);
+            padding: 36px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+        }
+        .comment-form-wrap {
+            width: 280px;
+            flex-shrink: 0;
+        }
+        .comment-form-card {
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: var(--radius-lg);
+            padding: 24px;
+            border: 1px solid var(--card-border);
+        }
+        .comment-form-card input,
+        .comment-form-card textarea {
+            width: 100%;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            background: rgba(255, 255, 255, 0.04);
+            border-radius: 14px;
+            padding: 12px 16px;
+            color: var(--text-main);
+            font-size: 15px;
+            margin-bottom: 14px;
+            outline: none;
+            transition: var(--transition-base);
+            font-family: inherit;
+            resize: vertical;
+        }
+        .comment-form-card input::placeholder,
+        .comment-form-card textarea::placeholder {
+            color: var(--text-dim);
+        }
+        .comment-form-card input:focus,
+        .comment-form-card textarea:focus {
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(224, 165, 38, 0.15);
+        }
+        .comment-form-card textarea {
+            min-height: 110px;
+        }
+        .comment-submit {
+            background: var(--primary);
+            color: #1a1305;
+            border: none;
+            border-radius: 50px;
+            padding: 12px 26px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition-base);
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .comment-submit:hover {
+            background: var(--primary-light);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(224, 165, 38, 0.3);
+        }
+        /* 评论列表 */
+        .comment-list-wrap {
+            flex: 1;
+        }
+        .comment-list {
+            max-height: 620px;
+            overflow-y: auto;
+            padding-right: 8px;
+            scrollbar-width: thin;
+            scrollbar-color: rgba(255, 255, 255, 0.2) transparent;
+        }
+        .comment-list::-webkit-scrollbar {
+            width: 6px;
+        }
+        .comment-list::-webkit-scrollbar-thumb {
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: 3px;
+        }
+        .comment-list::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .comment-card {
+            background: rgba(255, 255, 255, 0.025);
+            border: 1px solid var(--card-border);
+            border-radius: var(--radius-lg);
+            padding: 16px 18px;
+            margin-bottom: 14px;
+            transition: var(--transition-base);
+        }
+        .comment-card:hover {
+            border-color: rgba(224, 165, 38, 0.2);
+        }
+        .comment-header {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 10px;
+        }
+        .comment-avatar {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #1a1305;
+            font-size: 14px;
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+        .comment-user {
+            font-size: 15px;
+            font-weight: 600;
+            color: var(--text-main);
+            flex: 1;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .comment-time {
+            font-size: 12px;
+            color: var(--text-dim);
+            white-space: nowrap;
+        }
+        .comment-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            background: rgba(224, 165, 38, 0.15);
+            color: var(--primary);
+            font-size: 12px;
+            border-radius: 50px;
+            padding: 2px 10px;
+            margin-bottom: 8px;
+        }
+        .comment-body {
+            color: var(--text-sub);
+            font-size: 14px;
+            line-height: 1.8;
+            margin-bottom: 10px;
+        }
+        .comment-actions {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .comment-reply {
+            color: var(--text-dim);
+            font-size: 13px;
+            cursor: pointer;
+            transition: var(--transition-base);
+        }
+        .comment-reply:hover {
+            color: var(--primary);
+        }
+        .comment-stats {
+            display: flex;
+            gap: 16px;
+            font-size: 13px;
+            color: var(--text-dim);
+        }
+        .comment-stats span {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+        .scroll-hint {
+            text-align: center;
+            color: var(--text-dim);
+            font-size: 13px;
+            padding: 16px 0 4px;
+        }
+        /* ===== 页脚 ===== */
+        .site-footer {
+            padding: 36px 0;
+            background: #08070d;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            text-align: center;
+            position: relative;
+            z-index: 1;
+        }
+        .footer-text {
+            color: var(--text-dim);
+            font-size: 14px;
+            line-height: 1.8;
+        }
+        /* ===== 响应式 ===== */
+        @media (max-width: 1024px) {
+            .hero-inner {
+                flex-direction: column;
+                text-align: center;
+            }
+            .hero-left {
+                max-width: 100%;
+            }
+            .hero-subtitle {
+                margin: 0 auto 24px;
+            }
+            .hero-tags,
+            .hero-btns {
+                justify-content: center;
+            }
+            .adv-grid,
+            .video-grid,
+            .news-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .comment-wrap {
+                flex-direction: column;
+            }
+            .comment-form-wrap {
+                width: 100%;
+            }
+        }
+        @media (max-width: 768px) {
+            .nav-menu {
+                gap: 14px;
+            }
+            .nav-menu a {
+                font-size: 13px;
+            }
+            .hero h1 {
+                font-size: 32px;
+            }
+            .adv-grid,
+            .video-grid,
+            .news-grid {
+                grid-template-columns: 1fr;
+            }
+            .window-body {
+                flex-direction: column;
+            }
+            .window-aside {
+                width: 100%;
+                flex-direction: row;
+                justify-content: center;
+                border-right: none;
+                border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            }
+            .window-right {
+                width: 100%;
+                flex-direction: row;
+                justify-content: space-around;
+                border-left: none;
+                border-top: 1px solid rgba(255, 255, 255, 0.05);
+            }
+            .comment-wrap {
+                padding: 20px;
+            }
+        }
+        @media (max-width: 480px) {
+            .nav-menu {
+                display: none;
+            }
+            .hero-btns {
+                flex-direction: column;
+            }
+            .btn-primary,
+            .btn-secondary {
+                text-align: center;
+            }
+            .section-header h2 {
+                font-size: 28px;
+            }
+        }
+        /* ===== 动画 ===== */
+        @keyframes fadeSlideUp {
+            0% {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        @keyframes fadeSlideDown {
+            0% {
+                opacity: 0;
+                transform: translateY(-16px);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        @keyframes spin {
+            to {
+                transform: rotate(360deg);
+            }
+        }
+        /* 页面淡入 */
+        body {
+            animation: pageFade 0.4s ease-out;
+        }
+        @keyframes pageFade {
+            0% {
+                opacity: 0;
+            }
+            100% {
+                opacity: 1;
+            }
+        }
+        /* 滚轮进度条 */
+        .scroll-progress {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background: transparent;
+            z-index: 9999;
+        }
+        .scroll-progress-bar {
+            height: 100%;
+            background: linear-gradient(90deg, var(--primary), var(--primary-light));
+            width: 0;
+            transition: width 0.1s;
+        }
+    </style>
+</head>
+<body>
+    <!-- 滚轮进度条 -->
+    <div class="scroll-progress"><div class="scroll-progress-bar" id="scrollProgress"></div></div>
+    <!-- 粒子背景 -->
+    <canvas id="particle-canvas"></canvas>
+    <!-- ==================== 固定导航栏 ==================== -->
+    <nav class="site-nav">
+        <div class="nav-inner">
+            <a href="#" class="logo">
+                <svg class="logo-icon" width="42" height="42" viewBox="0 0 42 42" fill="none">
+                    <rect x="1.5" y="1.5" width="39" height="39" rx="9" stroke="#e0a526" stroke-width="2.5"/>
+                    <circle cx="21" cy="21" r="12" stroke="#e0a526" stroke-width="2"/>
+                    <path d="M21 13q5 4 0 8-5-4 0-8z" fill="#e0a526"/>
+                    <circle cx="21" cy="21" r="2.5" fill="#e0a526"/>
+                </svg>
+                <span class="logo-text">嗯～啊～亲一点～🔞🈲视频</span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="#section-advantage">核心优势</a></li>
+                <li><a href="#section-video">精选视频</a></li>
+                <li><a href="#section-news">相关资讯</a></li>
+                <li><a href="#section-faq">常见问题</a></li>
+                <li><a href="#section-comment">书友留言</a></li>
+            </ul>
+        </div>
+    </nav>
+    <!-- ==================== 首屏Banner ==================== -->
+    <section class="hero" id="hero">
+        <div class="container hero-inner">
+            <div class="hero-left">
+                <div class="hero-badge"><span>🔥</span>玄幻经典重磅推荐</div>
+                <h1>嗯～啊～亲一点～🔞🈲视频《我吃西红柿》</h1>
+                <p class="hero-subtitle">
+                    巴鲁克家族少年林雷的逆袭传奇，<br>
+                    一枚盘龙戒指开启至高神位面的征途。
+                </p>
+                <div class="hero-tags">
+                    <span class="tag">全文阅读</span>
+                    <span class="tag">TXT下载</span>
+                    <span class="tag">漫画改编</span>
+                    <span class="tag">动画化</span>
+                </div>
+                <div class="hero-btns">
+                    <a href="#section-advantage" class="btn-primary">开始阅读</a>
+                    <a href="#section-faq" class="btn-secondary">了解小说</a>
+                </div>
+            </div>
+            <div class="hero-right">
+                <div class="computer-window">
+                    <div class="window-topbar">
+                        <div class="topbar-dots">
+                            <span></span><span></span><span></span>
+                        </div>
+                        <div class="topbar-title">嗯～啊～亲一点～🔞🈲视频 · 在线书库</div>
+                    </div>
+                    <div class="window-body">
+                        <div class="window-aside">
+                            <div class="aside-icon">🐉</div>
+                            <div class="aside-name">盘龙<br>书库</div>
+                        </div>
+                        <div class="window-center">
+                            <div class="gauge-wrap">
+                                <svg width="160" height="160" viewBox="0 0 160 160">
+                                    <circle cx="80" cy="80" r="62" stroke="rgba(255,255,255,0.1)" stroke-width="10" fill="none"/>
+                                    <circle cx="80" cy="80" r="62" stroke="#e0a526" stroke-width="10" fill="none"
+                                    stroke-dasharray="389.6" stroke-dashoffset="77.9" stroke-linecap="round"/>
+                                </svg>
+                                <div class="gauge-value">80%</div>
+                                <div class="gauge-label">已读完进度</div>
+                            </div>
+                        </div>
+                        <div class="window-right">
+                            <div class="data-row"><span class="data-label">最新章节</span><span class="data-value">2582章</span></div>
+                            <div class="data-row"><span class="data-label">总字数</span><span class="data-value">336.5万</span></div>
+                            <div class="data-row"><span class="data-label">读者评分</span><span class="data-value">9.2</span></div>
+                            <div class="data-row"><span class="data-label">连载状态</span><span class="data-value">已完结</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ==================== 核心优势 ==================== -->
+    <section class="section-advantage" id="section-advantage">
+        <div class="container">
+            <div class="section-header">
+                <h2>为什么选择本站阅读《盘龙》</h2>
+                <p>流畅体验与海量内容的完美结合</p>
+            </div>
+            <div class="adv-grid">
+                <div class="adv-card">
+                    <div class="adv-icon">📖</div>
+                    <h3>全文精校</h3>
+                    <p>专业团队逐字校对，章节无错漏、无乱码，阅读体验纯粹干净。</p>
+                </div>
+                <div class="adv-card">
+                    <div class="adv-icon">⚡</div>
+                    <h3>极速更新</h3>
+                    <p>同步官方最新进度，首章发布后即时呈现，永不让书友久等。</p>
+                </div>
+                <div class="adv-card">
+                    <div class="adv-icon">📥</div>
+                    <h3>TXT下载</h3>
+                    <p>提供精校全本TXT + EPUB双格式下载，离线阅读畅通无阻。</p>
+                </div>
+                <div class="adv-card">
+                    <div class="adv-icon">📱</div>
+                    <h3>全端适配</h3>
+                    <p>手机、平板、电脑，多端同步阅读进度，无缝衔接追更。</p>
+                </div>
+                <div class="adv-card">
+                    <div class="adv-icon">🌙</div>
+                    <h3>沉浸模式</h3>
+                    <p>护眼夜间模式 + 宽行距排版，通宵刷书眼睛不疲劳。</p>
+                </div>
+                <div class="adv-card">
+                    <div class="adv-icon">💬</div>
+                    <h3>书友互动</h3>
+                    <p>章节评论区、角色讨论区，让追更不再孤独，畅聊盘龙。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ==================== 精选视频 ==================== -->
+    <section class="section-video" id="section-video">
+        <div class="container">
+            <div class="section-header">
+                <h2>热播<em style="color:var(--primary);font-style:normal;">盘龙</em>精选视频</h2>
+                <p>高燃名场面、深度解析，一网打尽</p>
+            </div>
+            <div class="video-grid">
+                <!-- 视频1 -->
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background:linear-gradient(135deg,#1a1427,#3b2a50);">
+                        <div class="cat-label">🔥 名场面</div>
+                        <div class="play-btn">▶</div>
+                        <div class="video-duration">08:24</div>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">林雷觉醒龙族血脉</h3>
+                        <p class="video-desc">巴鲁克家族千年秘密揭晓，林雷体内的龙族血脉全面爆发，圣域之战震撼开启。</p>
+                        <div class="video-meta">
+                            <span>👁 128万</span><span>👍 3.2万</span>
+                        </div>
+                        <div class="video-tags">
+                            <span class="tag-video">高燃</span>
+                            <span class="tag">觉醒</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- 视频2 -->
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background:linear-gradient(135deg,#201035,#2d1b69);">
+                        <div class="cat-label">📊 深度解构</div>
+                        <div class="play-btn">▶</div>
+                        <div class="video-duration">15:42</div>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">四大神位面全解析</h3>
+                        <p class="video-desc">地狱、幽冥、天堂、生命四大位面的势力分布与底层规则，一篇看懂盘龙大格局。</p>
+                        <div class="video-meta">
+                            <span>👁 86万</span><span>👍 2.1万</span>
+                        </div>
+                        <div class="video-tags">
+                            <span class="tag-video">神位面</span>
+                            <span class="tag">世界观</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- 视频3 -->
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background:linear-gradient(135deg,#0f172a,#1e293b);">
+                        <div class="cat-label">⚔️ 打斗混剪</div>
+                        <div class="play-btn">▶</div>
+                        <div class="video-duration">05:18</div>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">盘龙十大经典战斗</h3>
+                        <p class="video-desc">从乌山初战到巅峰对决，十大名场面混剪，一分钟燃爆热血回忆。</p>
+                        <div class="video-meta">
+                            <span>👁 96万</span><span>👍 2.8万</span>
+                        </div>
+                        <div class="video-tags">
+                            <span class="tag-video">混剪</span>
+                            <span class="tag">战斗</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- 视频4 -->
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background:linear-gradient(135deg,#1a2f23,#0f3d24);">
+                        <div class="cat-label">🎙 作者访谈</div>
+                        <div class="play-btn">▶</div>
+                        <div class="video-duration">22:10</div>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">我吃西红柿谈创作初衷</h3>
+                        <p class="video-desc">番茄亲述《盘龙》世界观构建思路、林雷角色雏形，以及创作背后的故事。</p>
+                        <div class="video-meta">
+                            <span>👁 54万</span><span>👍 1.9万</span>
+                        </div>
+                        <div class="video-tags">
+                            <span class="tag-video">访谈</span>
+                            <span class="tag">作者</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- 视频5 -->
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background:linear-gradient(135deg,#2d1f3d,#4a2c5e);">
+                        <div class="cat-label">💍 神器盘点</div>
+                        <div class="play-btn">▶</div>
+                        <div class="video-duration">11:36</div>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">盘龙戒指的隐藏神力</h3>
+                        <p class="video-desc">盘点盘龙戒指从辅助道具到主神神器的进化路径，它究竟藏着多少秘密？</p>
+                        <div class="video-meta">
+                            <span>👁 42万</span><span>👍 9100</span>
+                        </div>
+                        <div class="video-tags">
+                            <span class="tag-video">神器</span>
+                            <span class="tag">揭秘</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- 视频6 -->
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background:linear-gradient(135deg,#3d1d1d,#5e2a2a);">
+                        <div class="cat-label">🎭 人物志</div>
+                        <div class="play-btn">▶</div>
+                        <div class="video-duration">09:58</div>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">贝鲁特：忠诚与神力的化身</h3>
+                        <p class="video-desc">看似冷漠的贝鲁特，如何一步步指引林雷走向巅峰？四大神兽的宿命。</p>
+                        <div class="video-meta">
+                            <span>👁 37万</span><span>👍 7800</span>
+                        </div>
+                        <div class="video-tags">
+                            <span class="tag-video">人物</span>
+                            <span class="tag">贝鲁特</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ==================== 相关资讯 ==================== -->
+    <section class="section-news" id="section-news">
+        <div class="container">
+            <div class="section-header">
+                <h2>相关资讯</h2>
+                <p>盘龙最新动态、同人创作、行业观察</p>
+                <div style="width:48px;height:3px;background:var(--primary);margin:20px auto 0;border-radius:4px;"></div>
+            </div>
+            <div class="news-grid">
+                <article class="news-card">
+                    <div class="news-date">2026-01-12</div>
+                    <h3 class="news-title">盘龙动画番剧正式备案</h3>
+                    <p class="news-excerpt">知名动画公司宣布《盘龙》动画项目启动，预计2027年上线。</p>
+                    <a href="#section-video" class="news-link">查看详情 →</a>
+                </article>
+                <article class="news-card">
+                    <div class="news-date">2026-01-10</div>
+                    <h3 class="news-title">番茄访谈：盘龙原来有隐藏结局</h3>
+                    <p class="news-excerpt">我吃西红柿新访谈中透露盘龙原本的结局构想，引发粉丝热议。</p>
+                    <a href="#section-video" class="news-link">查看详情 →</a>
+                </article>
+                <article class="news-card">
+                    <div class="news-date">2026-01-08</div>
+                    <h3 class="news-title">盘龙漫画单行本销量破百万</h3>
+                    <p class="news-excerpt">漫画版延续小说热度，重印第8次，实体书粉丝收藏热情高涨。</p>
+                    <a href="#section-video" class="news-link">查看详情 →</a>
+                </article>
+                <article class="news-card">
+                    <div class="news-date">2026-01-05</div>
+                    <h3 class="news-title">当代玄幻小说热门IP影响力榜</h3>
+                    <p class="news-excerpt">盘龙位列前三，被评“网络小说西幻启蒙之作”。</p>
+                    <a href="#section-video" class="news-link">查看详情 →</a>
+                </article>
+                <article class="news-card">
+                    <div class="news-date">2026-01-03</div>
+                    <h3 class="news-title">B站UP主发起盘龙名场面仿拍</h3>
+                    <p class="news-excerpt">真人版短剧混剪播放量破200万，评论区一片叫好。</p>
+                    <a href="#section-video" class="news-link">查看详情 →</a>
+                </article>
+                <article class="news-card">
+                    <div class="news-date">2026-01-01</div>
+                    <h3 class="news-title">盘龙手办众筹一天超额10倍</h3>
+                    <p class="news-excerpt">林雷·巴鲁克1/7雕像开启众筹，目标金额瞬间达成。</p>
+                    <a href="#section-video" class="news-link">查看详情 →</a>
+                </article>
+            </div>
+        </div>
+    </section>
+    <!-- ==================== 常见问题 ==================== -->
+    <section class="section-faq" id="section-faq">
+        <div class="container">
+            <div class="section-header">
+                <h2>《盘龙》常见疑问解答</h2>
+                <p>关于小说设定、角色与剧情的硬核解析</p>
+            </div>
+            <div class="faq-list">
+                <!-- FAQ1 -->
+                <div class="faq-item active">
+                    <div class="faq-question">
+                        <i class="fa-solid fa-ring"></i>
+                        <h3>盘龙戒指的真正来历是什么？</h3>
+                        <span class="faq-toggle-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <ul>
+                            <li>盘龙戒指是由四位至高主神联手打造的至高神器，蕴含完整世界规则。</li>
+                            <li>戒指内自成一界，名为“盘龙世界”，时间流速是外界的数倍。</li>
+                            <li>它被遗落在乌山镇附近的魔法森林，静待真正的有缘人。</li>
+                            <li>林雷是第一任真正完全驾驭戒指力量的主人，之前数位持有者均未觉醒。</li>
+                            <li>戒指的终极秘密与主神格的核心法则紧密相连，是成神关键的钥匙。</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- FAQ2 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <i class="fa-solid fa-person-rays"></i>
+                        <h3>林雷如何从平凡少年成长为至高主神？</h3>
+                        <span class="faq-toggle-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <ul>
+                            <li>林雷·巴鲁克出身没落贵族家族，自幼在乌山镇长大，生活清苦。</li>
+                            <li>他意外获得盘龙戒指，从此魔法、斗气双修，天赋逐渐展露。</li>
+                            <li>在学院求学期间结识挚友，并激发巴鲁克家族隐藏的龙族血脉。</li>
+                            <li>数次生死危机后突破圣域、成神，进入四大神位面历练。</li>
+                            <li>最终融合多枚主神格、掌控盘龙世界，成为新一代至高主神。</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- FAQ3 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <i class="fa-solid fa-layer-group"></i>
+                        <h3>《盘龙》的四大神位面分别是什么？</h3>
+                        <span class="faq-toggle-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <ul>
+                            <li>小说设定为地狱、冥界、天堂、天界四大主神位面，环绕物质界运行。</li>
+                            <li>各主神在其中建立神殿，分割统治区域，势力关系错综复杂。</li>
+                            <li>地狱以试炼和战斗为主，冥界掌管灵魂循环，天堂是光明阵营的大本营。</li>
+                            <li>林雷在幽冥位面历经多次生死战，获得重要突破契机。</li>
+                            <li>位面之间可相互传送，但也暗含着诸神战争的导火索。</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- FAQ4 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <h3>贝鲁特的真实身份是什么？</h3>
+                        <span class="faq-toggle-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <ul>
+                            <li>贝鲁特表面是位圣域极限的魔兽长老，实则为主神级别的远古神兽。</li>
+                            <li>他的本体是四大神兽之一的玄武后裔，拥有极其强悍的防御力。</li>
+                            <li>他守护着巴鲁克家族的血脉秘密，以引导者身份暗中保护林雷。</li>
+                            <li>贝鲁特与盘龙戒指的前任主人有渊源，因此深知戒指威力。</li>
+                            <li>他最终在林雷成神路上多次关键地点出手，是亦师亦友的存在。</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- FAQ5 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <i class="fa-solid fa-dragon"></i>
+                        <h3>“盘龙世界”的设定究竟有多独特？</h3>
+                        <span class="faq-toggle-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <ul>
+                            <li>盘龙世界是戒指内独立存在的完整位面，有独立的法则体系。</li>
+                            <li>其中的时间流速是外界的三到五倍，修炼者可在其中加速成长。</li>
+                            <li>世界核心蕴含着主神级别的规则之力，是林雷最重要的底牌。</li>
+                            <li>随着林雷实力提升，盘龙世界也会不断解锁新的区域和秘藏。</li>
+                            <li>这一设定让“随身位面流”小说在之后大量涌现，影响深远。</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- FAQ6 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <i class="fa-solid fa-star"></i>
+                        <h3>《盘龙》中哪一幕最让读者震撼？</h3>
+                        <span class="faq-toggle-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <ul>
+                            <li>林雷在圣域测试中当场突破、化身黄金龙人，全场震惊。</li>
+                            <li>德林·巴鲁克爷爷为救林雷燃烧生命，慷慨赴死的一幕催泪无数。</li>
+                            <li>林雷与主神级强者对决时，盘龙戒指完全解封的瞬间天地变色。</li>
+                            <li>巴鲁克家族千年秘密揭晓、龙族血脉源头浮现的时刻令人起鸡皮疙瘩。</li>
+                            <li>大结局时林雷与家人团聚、成为至高主神，画上圆满句号。</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ==================== 评论留言 ==================== -->
+    <section class="section-comment" id="section-comment">
+        <div class="container">
+            <div class="section-header">
+                <h2>书友热评</h2>
+                <p>来自盘龙读者的真实声音</p>
+                <div style="width:48px;height:3px;background:var(--primary);margin:20px auto 0;border-radius:4px;"></div>
+            </div>
+            <div class="comment-wrap">
+                <!-- 左：发布留言表单 -->
+                <div class="comment-form-wrap">
+                    <div class="comment-form-card">
+                        <input type="text" placeholder="你的昵称" maxlength="16">
+                        <textarea placeholder="写下你对本站剧集、功能的看法与建议..."></textarea>
+                        <button class="comment-submit">↑ 发布留言</button>
+                    </div>
+                </div>
+                <!-- 右：历史评论列表 -->
+                <div class="comment-list-wrap">
+                    <div class="comment-list" id="commentList">
+                        <!-- 动态JS生成50条 -->
+                    </div>
+                    <div class="scroll-hint">↓ 向下滑动查看更多留言 ↓</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ==================== 页脚 ==================== -->
+    <footer class="site-footer">
+        <div class="container">
+            <p class="footer-text">
+                © 2026 嗯～啊～亲一点～🔞🈲视频阅读站 · 本站内容仅供文学爱好者交流学习，请于下载后24小时内删除。
+            </p>
+            <p class="footer-text" style="margin-top:6px;">
+                本页关键词：嗯～啊～亲一点～🔞🈲视频 | 盘龙全文阅读 | 我吃西红柿 | 奇幻玄幻
+            </p>
+        </div>
+    </footer>
+    <!-- ==================== 结构化数据Schema ==================== -->
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [{
+                "@type": "Question",
+                "name": "盘龙戒指的真正来源是什么？",
+                "acceptedAnswer": { "@type": "Answer", "text": "盘龙戒指是四位至高主神联手打造的至高神器，内嵌盘龙世界，遗落在乌山镇等待有缘人，林雷是首位真正驾驭它的主人。" }
+            }, {
+                "@type": "Question",
+                "name": "林雷如何成为至高主神？",
+                "acceptedAnswer": { "@type": "Answer", "text": "林雷通过盘龙戒指获得传承，历经学院修炼、血脉觉醒、神位面历练，最终融合主神格掌控盘龙世界，成为至高主神。" }
+            }, {
+                "@type": "Question",
+                "name": "《盘龙》的四大神位面是哪些？",
+                "acceptedAnswer": { "@type": "Answer", "text": "四大神位面为地狱、冥界、天堂、天界，势力交织，是小说后期剧情的重要舞台。" }
+            }, {
+                "@type": "Question",
+                "name": "贝鲁特的真实身份是什么？",
+                "acceptedAnswer": { "@type": "Answer", "text": "贝鲁特是四大神兽之一的玄武后裔，真实实力为主神级别，暗中守护林雷并引导其成长。" }
+            }, {
+                "@type": "Question",
+                "name": "盘龙世界的设定有多大？",
+                "acceptedAnswer": { "@type": "Answer", "text": "盘龙世界是戒指内的完整位面，时间流速是外界数倍，蕴含主神规则之力，随林雷实力提升不断解锁新区域。" }
+            }, {
+                "@type": "Question",
+                "name": "《盘龙》中哪些场面最经典？",
+                "acceptedAnswer": { "@type": "Answer", "text": "包括林雷圣域化龙、德林爷爷牺牲、戒指解封、家族血脉觉醒和大结局主神之姿等名场面。" }
+            }]
+        }
+    </script>
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "VideoObject",
+            "name": "盘龙精选视频解析合集",
+            "description": "嗯～啊～亲一点～🔞🈲视频相关高燃名场面、世界观解析、角色盘点等精选视频内容。",
+            "thumbnailUrl": "https://example.com/images/panlong-video.jpg",
+            "uploadDate": "2026-01-12T10:00:00+08:00",
+            "publisher": { "@type": "Organization", "name": "嗯～啊～亲一点～🔞🈲视频阅读站" }
+        }
+    </script>
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "name": "嗯～啊～亲一点～🔞🈲视频相关资讯动态",
+            "description": "盘龙动画化、漫画销量、作者访谈等最新资讯汇总。",
+            "datePublished": "2026-01-12T09:00:00+08:00",
+            "dateModified": "2026-01-13T09:00:00+08:00",
+            "author": { "@type": "Organization", "name": "嗯～啊～亲一点～🔞🈲视频阅读站" }
+        }
+    </script>
+    <!-- ==================== 自定义JavaScript ==================== -->
+    <script>
+        // ===== 粒子背景 =====
+        (function() {
+            const canvas = document.getElementById('particle-canvas');
+            const ctx = canvas.getContext('2d');
+            let w, h, particles;
+            function resize() {
+                w = canvas.width = window.innerWidth;
+                h = canvas.height = window.innerHeight;
+            }
+            resize();
+            window.addEventListener('resize', resize);
+            const count = Math.min(40, Math.floor(window.innerWidth / 30));
+            particles = Array.from({ length: count }, () => ({
+                x: Math.random() * w,
+                y: Math.random() * h,
+                vx: (Math.random() - 0.5) * 0.3,
+                vy: (Math.random() - 0.5) * 0.3,
+                r: Math.random() * 2 + 0.5,
+                a: Math.random() * 0.4 + 0.2
+            }));
+            function draw() {
+                ctx.clearRect(0, 0, w, h);
+                particles.forEach(p => {
+                    p.x += p.vx;
+                    p.y += p.vy;
+                    if (p.x < 0) p.x = w;
+                    if (p.x > w) p.x = 0;
+                    if (p.y < 0) p.y = h;
+                    if (p.y > h) p.y = 0;
+                    ctx.beginPath();
+                    ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+                    ctx.fillStyle = `rgba(224, 165, 38, ${p.a})`;
+                    ctx.fill();
+                });
+                requestAnimationFrame(draw);
+            }
+            draw();
+        })();
+        // ===== 滚动进度条 =====
+        const progressBar = document.getElementById('scrollProgress');
+        window.addEventListener('scroll', () => {
+            const scrollTop = window.scrollY;
+            const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+            const progress = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+            progressBar.style.width = progress + '%';
+        });
+        // ===== FAQ手风琴 =====
+        const faqItems = document.querySelectorAll('.faq-item');
+        faqItems.forEach(item => {
+            const question = item.querySelector('.faq-question');
+            question.addEventListener('click', () => {
+                const isActive = item.classList.contains('active');
+                // 全部折叠
+                faqItems.forEach(i => i.classList.remove('active'));
+                // 如果之前没开，就打开当前
+                if (!isActive) {
+                    item.classList.add('active');
+                } else {
+                    // 保持全部折叠? 我们默认第一个开启，但允许全部关闭。
+                    // 不过为了手风琴体验，让第一个保持关闭状态也可以
+                }
+            });
+        });
+        // ===== 动态生成50条评论 =====
+        (function() {
+            const list = document.getElementById('commentList');
+            if (!list) return;
+            const comments = [{
+                u: '熬夜读盘龙',
+                t: '热议',
+                b: '追了三年盘龙，终于等到动画化了！期待值拉满！',
+                d: '2026-01-13 22:31',
+                like: 886,
+                rep: 12
+            }, {
+                u: '戒指控',
+                t: '精彩',
+                b: '林雷觉醒那段太燃了，看得我头皮发麻。',
+                d: '2026-01-13 21:47',
+                like: 672,
+                rep: 8
+            }, {
+                u: '乌山少年',
+                t: '好评',
+                b: '这个页面做得真好，找遍全网就这里的章节最全。',
+                d: '2026-01-13 20:15',
+                like: 233,
+                rep: 3
+            }, {
+                u: '玄武后裔',
+                t: '观点',
+                b: '贝鲁特出场的时候我鸡皮疙瘩都起来了。',
+                d: '2026-01-13 19:02',
+                like: 410,
+                rep: 5
+            }, {
+                u: '戒指收藏家',
+                t: '热门',
+                b: '盘龙戒指的设定太帅了，想要一枚同款。',
+                d: '2026-01-13 18:44',
+                like: 523,
+                rep: 9
+            }, {
+                u: '三刷选手',
+                t: '理性',
+                b: '小说刷了三遍，每次都有新发现。',
+                d: '2026-01-13 17:30',
+                like: 187,
+                rep: 2
+            }, {
+                u: '原著党护体',
+                t: '讨论',
+                b: '希望动画组不要魔改剧情，原著党哭求。',
+                d: '2026-01-13 16:58',
+                like: 902,
+                rep: 16
+            }, {
+                u: '赶路人',
+                t: '热议',
+                b: '什么时候出TXT大字版啊，老花眼看不惯小字。',
+                d: '2026-01-13 15:22',
+                like: 98,
+                rep: 4
+            }, {
+                u: 'CP粉头',
+                t: '催更',
+                b: '林雷和艾丽斯这对CP太好磕了。',
+                d: '2026-01-13 14:09',
+                like: 756,
+                rep: 11
+            }, {
+                u: '家族秘辛迷',
+                t: '精彩',
+                b: '巴鲁克家族的秘密真的惊到我了。',
+                d: '2026-01-13 13:37',
+                like: 321,
+                rep: 6
+            }, {
+                u: '西幻爱好者',
+                t: '观点',
+                b: '盘龙的世界观比很多西幻小说都宏大。',
+                d: '2026-01-13 12:50',
+                like: 644,
+                rep: 7
+            }, {
+                u: '奇幻小说迷',
+                t: '好评',
+                b: '番茄的想象力真是无敌了。',
+                d: '2026-01-13 11:24',
+                like: 288,
+                rep: 2
+            }, {
+                u: '入坑新人',
+                t: '讨论',
+                b: '看了盘龙才入的玄幻坑，回不去了。',
+                d: '2026-01-13 10:45',
+                like: 174,
+                rep: 5
+            }, {
+                u: '德林爷爷粉',
+                t: '催更',
+                b: '德林爷爷牺牲那段我哭得稀里哗啦。',
+                d: '2026-01-13 09:33',
+                like: 983,
+                rep: 14
+            }, {
+                u: '多端同步者',
+                t: '好评',
+                b: '手机电脑同步太好了，通勤路上也能看。',
+                d: '2026-01-13 08:56',
+                like: 145,
+                rep: 1
+            }, {
+                u: '理性对比党',
+                t: '理性',
+                b: '个人觉得盘龙比星辰变更耐看。',
+                d: '2026-01-13 08:12',
+                like: 267,
+                rep: 10
+            }, {
+                u: '番外求更',
+                t: '催更',
+                b: '求更新番外篇！正片根本不够看！',
+                d: '2026-01-13 07:40',
+                like: 512,
+                rep: 6
+            }, {
+                u: '护眼星人',
+                t: '热门',
+                b: '这个页面的颜色看着真舒服，不刺眼。',
+                d: '2026-01-13 06:28',
+                like: 338,
+                rep: 4
+            }, {
+                u: 'TXT收集者',
+                t: '好评',
+                b: '下载的TXT版排版很工整，给满分。',
+                d: '2026-01-13 05:55',
+                like: 203,
+                rep: 2
+            }, {
+                u: '热血不凉',
+                t: '精彩',
+                b: '林雷打架从没输过，热血爽文天花板。',
+                d: '2026-01-13 04:44',
+                like: 897,
+                rep: 13
+            }, {
+                u: '反派观察员',
+                t: '观点',
+                b: '不知道为什么有点心疼那个反派。',
+                d: '2026-01-13 03:31',
+                like: 176,
+                rep: 3
+            }, {
+                u: '位面旅客',
+                t: '热门',
+                b: '四大神位面的设定太震撼了。',
+                d: '2026-01-13 02:18',
+                like: 684,
+                rep: 9
+            }, {
+                u: '声控CV',
+                t: '讨论',
+                b: '动画的配音人选定了吗？希望贴脸。',
+                d: '2026-01-13 01:59',
+                like: 134,
+                rep: 7
+            }, {
+                u: '魔法梦',
+                t: '热议',
+                b: '每次看完盘龙都会产生幻觉，想修炼魔法。',
+                d: '2026-01-12 23:42',
+                like: 222,
+                rep: 5
+            }, {
+                u: '摸鱼大师',
+                t: '好评',
+                b: '这才是玄幻小说该有的样子。',
+                d: '2026-01-12 22:20',
+                like: 356,
+                rep: 2
+            }, {
+                u: '深夜追更党',
+                t: '精彩',
+                b: '半夜摸鱼看小说，这个页面加载很快。',
+                d: '2026-01-12 21:11',
+                like: 187,
+                rep: 1
+            }, {
+                u: '亲情线控',
+                t: '观点',
+                b: '想看到林雷和他妈妈的剧情多一点。',
+                d: '2026-01-12 20:26',
+                like: 255,
+                rep: 4
+            }, {
+                u: '漫画家',
+                t: '热议',
+                b: '盘龙的漫画版本也不错，画风华丽。',
+                d: '2026-01-12 19:45',
+                like: 432,
+                rep: 6
+            }, {
+                u: '西幻旅人',
+                t: '理性',
+                b: '自从看了盘龙，对西幻小说有了新认知。',
+                d: '2026-01-12 18:30',
+                like: 291,
+                rep: 3
+            }, {
+                u: '书荒拯救者',
+                t: '讨论',
+                b: '有没有同款世界观的小说推荐？',
+                d: '2026-01-12 17:08',
+                like: 146,
+                rep: 11
+            }, {
+                u: '神秘老头',
+                t: '精彩',
+                b: '老爷子德林才是隐藏大佬吧？',
+                d: '2026-01-12 16:22',
+                like: 720,
+                rep: 8
+            }, {
+                u: '弹幕来了',
+                t: '催更',
+                b: '希望弹幕功能尽快上线，一起看才热闹。',
+                d: '2026-01-12 15:37',
+                like: 165,
+                rep: 4
+            }, {
+                u: '魔法学者',
+                t: '热门',
+                b: '盘龙世界里的魔法体系好有意思。',
+                d: '2026-01-12 14:18',
+                like: 348,
+                rep: 5
+            }, {
+                u: '一读到底',
+                t: '热议',
+                b: '举报！这本书有毒，熬夜也要看完。',
+                d: '2026-01-12 13:55',
+                like: 819,
+                rep: 10
+            }, {
+                u: '甜文研究员',
+                t: '好评',
+                b: '林雷和迪莉娅的感情线太甜了。',
+                d: '2026-01-12 12:40',
+                like: 287,
+                rep: 7
+            }, {
+                u: '梦幻配色控',
+                t: '观点',
+                b: '这套配色真的很沉浸，梦幻玄幻感十足。',
+                d: '2026-01-12 11:26',
+                like: 198,
+                rep: 2
+            }, {
+                u: '战斗狂人',
+                t: '精彩',
+                b: '圣域之战我刷了不下十遍。',
+                d: '2026-01-12 10:15',
+                like: 566,
+                rep: 4
+            }, {
+                u: '桃花源寻访者',
+                t: '讨论',
+                b: '戒指里的世界像个桃花源，想去里面度假。',
+                d: '2026-01-12 09:34',
+                like: 213,
+                rep: 6
+            }, {
+                u: '量大管饱',
+                t: '好评',
+                b: '番茄的书真是字数保证，量大管饱。',
+                d: '2026-01-12 08:51',
+                like: 629,
+                rep: 3
+            }, {
+                u: '血脉觉醒',
+                t: '热门',
+                b: '巴鲁克家族的龙族血统太加分了。',
+                d: '2026-01-12 07:28',
+                like: 471,
+                rep: 8
+            }, {
+                u: '阵营观察者',
+                t: '理性',
+                b: '为什么小说里神都要搞阵营对立啊。',
+                d: '2026-01-12 06:17',
+                like: 158,
+                rep: 5
+            }, {
+                u: '结局党',
+                t: '讨论',
+                b: '盘龙的结局是HE吧？怕刀不敢看。',
+                d: '2026-01-12 05:02',
+                like: 96,
+                rep: 3
+            }, {
+                u: '考古学家',
+                t: '精彩',
+                b: '想看林雷爹娘的年轻时代。',
+                d: '2026-01-12 04:26',
+                like: 184,
+                rep: 2
+            }, {
+                u: '排版舒适',
+                t: '好评',
+                b: '这个网站的排版爱了，间距太舒服了。',
+                d: '2026-01-12 03:47',
+                like: 309,
+                rep: 1
+            }, {
+                u: '同好社',
+                t: '热议',
+                b: '追更过程中认识了很多同好，真开心。',
+                d: '2026-01-12 02:33',
+                like: 231,
+                rep: 9
+            }, {
+                u: '大片脑补王',
+                t: '观点',
+                b: '主神之间的打斗场面能拍出来就绝了。',
+                d: '2026-01-12 01:50',
+                like: 624,
+                rep: 13
+            }, {
+                u: '夜猫子',
+                t: '催更',
+                b: '建议加个夜间模式，宿舍党深夜必备。',
+                d: '2026-01-12 00:44',
+                like: 188,
+                rep: 4
+            }, {
+                u: '秘密揭晓',
+                t: '精彩',
+                b: '盘龙戒指真正的威力终于揭秘了！',
+                d: '2026-01-11 23:58',
+                like: 411,
+                rep: 6
+            }, {
+                u: '新粉求带',
+                t: '讨论',
+                b: '我是个新粉，从哪一卷开始看比较好？',
+                d: '2026-01-11 22:36',
+                like: 132,
+                rep: 8
+            }, {
+                u: '典中典',
+                t: '热门',
+                b: '果然经典就是经典，十年后看依然能打。',
+                d: '2026-01-11 21:19',
+                like: 738,
+                rep: 11
+            }];
+            comments.sort((a, b) => new Date(b.d) - new Date(a.d));
+            const tagIcon = { 热议: '🔥', 理性: '⚖️', 热门: '📈', 观点: '💡', 精彩: '✨', 讨论: '💬', 催更: '⏰', 好评: '👍' };
+            comments.forEach((c, i) => {
+                const card = document.createElement('div');
+                card.className = 'comment-card';
+                card.innerHTML = `
+                    <div class="comment-header">
+                        <div class="comment-avatar">${c.u.charAt(0)}</div>
+                        <div class="comment-user">${c.u}</div>
+                        <div class="comment-time">${c.d}</div>
+                    </div>
+                    <div class="comment-tag">${tagIcon[c.t] || '💬'} ${c.t}</div>
+                    <div class="comment-body">${c.b}</div>
+                    <div class="comment-actions">
+                        <span class="comment-reply">↩ 回复</span>
+                        <div class="comment-stats">
+                            <span>👍 ${c.like}</span>
+                            <span>💬 ${c.rep}</span>
+                        </div>
+                    </div>
+                `;
+                list.appendChild(card);
+            });
+        })();
+    </script>
+</body>
+</html>
